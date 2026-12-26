@@ -1,0 +1,11 @@
+PoW                 difficulty 1   expected=      16 measured=      9.1 mean attempts  time=0.0000240s
+PoW                 difficulty 2   expected=     256 measured=    136.4 mean attempts  time=0.0002850s
+PoW                 difficulty 3   expected=    4096 measured=   2586.6 mean attempts  time=0.0054550s
+PoW                 difficulty 4   expected=   65536 measured=  67564.5 mean attempts  time=0.1407870s
+PoS                 MFG stake 50   expected=    50.0 measured=     51.2 % of slots     time=0.0000001s
+PoS                 QC stake 30    expected=    30.0 measured=     29.6 % of slots     time=0.0000001s
+PoS                 LOG stake 20   expected=    20.0 measured=     19.2 % of slots     time=0.0000001s
+PoS (MFG slashed)   MFG stake 30   expected=    37.5 measured=     38.0 % of slots     time=0.0000001s
+PoS (MFG slashed)   QC stake 30    expected=    37.5 measured=     37.9 % of slots     time=0.0000001s
+PoS (MFG slashed)   LOG stake 20   expected=    25.0 measured=     24.1 % of slots     time=0.0000001s
+Toy models only. No network, no real stake, no finality.

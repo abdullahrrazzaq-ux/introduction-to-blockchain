@@ -1,0 +1,245 @@
+{
+ "notice": "All companies, batches, reports and identities are invented.",
+ "events": [
+  {
+   "nonce": "sample-0001",
+   "timestamp_utc": "2026-01-01T08:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-001",
+   "note": "synthetic bearing batch"
+  },
+  {
+   "nonce": "sample-0002",
+   "timestamp_utc": "2026-01-01T09:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-002",
+   "note": "synthetic gear batch"
+  },
+  {
+   "nonce": "sample-0003",
+   "timestamp_utc": "2026-01-01T10:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-003",
+   "note": "synthetic valve batch"
+  },
+  {
+   "nonce": "sample-0004",
+   "timestamp_utc": "2026-01-01T11:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-004",
+   "note": "synthetic pump housing batch"
+  },
+  {
+   "nonce": "sample-0005",
+   "timestamp_utc": "2026-01-01T12:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-005",
+   "note": "synthetic shaft batch"
+  },
+  {
+   "nonce": "sample-0006",
+   "timestamp_utc": "2026-01-01T13:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-006",
+   "note": "synthetic bracket batch"
+  },
+  {
+   "nonce": "sample-0007",
+   "timestamp_utc": "2026-01-01T14:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-007",
+   "note": "synthetic seal batch"
+  },
+  {
+   "nonce": "sample-0008",
+   "timestamp_utc": "2026-01-01T15:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-008",
+   "note": "synthetic rotor batch"
+  },
+  {
+   "nonce": "sample-0009",
+   "timestamp_utc": "2026-01-02T08:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-009",
+   "note": "synthetic flange batch"
+  },
+  {
+   "nonce": "sample-0010",
+   "timestamp_utc": "2026-01-02T09:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "BATCH_CREATED",
+   "batch_id": "LOT-2026-010",
+   "note": "synthetic coupling batch"
+  },
+  {
+   "nonce": "sample-0011",
+   "timestamp_utc": "2026-01-02T10:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_APPROVED",
+   "batch_id": "LOT-2026-001",
+   "cert_id": "CERT-2026-001",
+   "report": "SYNTHETIC QC REPORT\nBatch: LOT-2026-001\nItem: bearing\nHardness: pass\nDimensions: pass\n"
+  },
+  {
+   "nonce": "sample-0012",
+   "timestamp_utc": "2026-01-02T11:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_APPROVED",
+   "batch_id": "LOT-2026-002",
+   "cert_id": "CERT-2026-002",
+   "report": "SYNTHETIC QC REPORT\nBatch: LOT-2026-002\nItem: gear\nHardness: pass\nDimensions: pass\n"
+  },
+  {
+   "nonce": "sample-0013",
+   "timestamp_utc": "2026-01-02T12:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_APPROVED",
+   "batch_id": "LOT-2026-003",
+   "cert_id": "CERT-2026-003",
+   "report": "SYNTHETIC QC REPORT\nBatch: LOT-2026-003\nItem: valve\nHardness: pass\nDimensions: pass\n"
+  },
+  {
+   "nonce": "sample-0014",
+   "timestamp_utc": "2026-01-02T13:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_APPROVED",
+   "batch_id": "LOT-2026-004",
+   "cert_id": "CERT-2026-004",
+   "report": "SYNTHETIC QC REPORT\nBatch: LOT-2026-004\nItem: pump housing\nHardness: pass\nDimensions: pass\n"
+  },
+  {
+   "nonce": "sample-0015",
+   "timestamp_utc": "2026-01-02T14:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_APPROVED",
+   "batch_id": "LOT-2026-005",
+   "cert_id": "CERT-2026-005",
+   "report": "SYNTHETIC QC REPORT\nBatch: LOT-2026-005\nItem: shaft\nHardness: pass\nDimensions: pass\n"
+  },
+  {
+   "nonce": "sample-0016",
+   "timestamp_utc": "2026-01-02T15:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_APPROVED",
+   "batch_id": "LOT-2026-006",
+   "cert_id": "CERT-2026-006",
+   "report": "SYNTHETIC QC REPORT\nBatch: LOT-2026-006\nItem: bracket\nHardness: pass\nDimensions: pass\n"
+  },
+  {
+   "nonce": "sample-0017",
+   "timestamp_utc": "2026-01-03T08:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_APPROVED",
+   "batch_id": "LOT-2026-007",
+   "cert_id": "CERT-2026-007",
+   "report": "SYNTHETIC QC REPORT\nBatch: LOT-2026-007\nItem: seal\nHardness: pass\nDimensions: pass\n"
+  },
+  {
+   "nonce": "sample-0018",
+   "timestamp_utc": "2026-01-03T09:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "QC_REJECTED",
+   "batch_id": "LOT-2026-008",
+   "note": "dimension out of tolerance"
+  },
+  {
+   "nonce": "sample-0019",
+   "timestamp_utc": "2026-01-03T10:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "DISPATCHED",
+   "batch_id": "LOT-2026-001",
+   "note": "to warehouse W-1"
+  },
+  {
+   "nonce": "sample-0020",
+   "timestamp_utc": "2026-01-03T11:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "DISPATCHED",
+   "batch_id": "LOT-2026-002",
+   "note": "to warehouse W-1"
+  },
+  {
+   "nonce": "sample-0021",
+   "timestamp_utc": "2026-01-03T12:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "DISPATCHED",
+   "batch_id": "LOT-2026-003",
+   "note": "to warehouse W-1"
+  },
+  {
+   "nonce": "sample-0022",
+   "timestamp_utc": "2026-01-03T13:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "DISPATCHED",
+   "batch_id": "LOT-2026-004",
+   "note": "to warehouse W-1"
+  },
+  {
+   "nonce": "sample-0023",
+   "timestamp_utc": "2026-01-03T14:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "DISPATCHED",
+   "batch_id": "LOT-2026-005",
+   "note": "to warehouse W-1"
+  },
+  {
+   "nonce": "sample-0024",
+   "timestamp_utc": "2026-01-03T15:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "RECEIVED",
+   "batch_id": "LOT-2026-001",
+   "note": "received at W-1"
+  },
+  {
+   "nonce": "sample-0025",
+   "timestamp_utc": "2026-01-04T08:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "RECEIVED",
+   "batch_id": "LOT-2026-002",
+   "note": "received at W-1"
+  },
+  {
+   "nonce": "sample-0026",
+   "timestamp_utc": "2026-01-04T09:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "RECEIVED",
+   "batch_id": "LOT-2026-003",
+   "note": "received at W-1"
+  },
+  {
+   "nonce": "sample-0027",
+   "timestamp_utc": "2026-01-04T10:00:00Z",
+   "actor": "LOG-A-01",
+   "event_type": "RECEIVED",
+   "batch_id": "LOT-2026-004",
+   "note": "received at W-1"
+  },
+  {
+   "nonce": "sample-0028",
+   "timestamp_utc": "2026-01-04T11:00:00Z",
+   "actor": "QC-A-01",
+   "event_type": "CERT_REVOKED",
+   "batch_id": "LOT-2026-002",
+   "cert_id": "CERT-2026-002",
+   "note": "test equipment fault"
+  },
+  {
+   "nonce": "sample-0029",
+   "timestamp_utc": "2026-01-04T12:00:00Z",
+   "actor": "MFG-A-01",
+   "event_type": "RECALLED",
+   "batch_id": "LOT-2026-003",
+   "note": "material defect found"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+CPU: Intel(R) Xeon(R) Processor @ 2.30GHz
+OS: Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39
+Python: 3.13.18
+SQLite: 3.55.0
+Method: new signed ledger per size; audits use perf_counter; medians of 5 (rules audit, full scan), 30 (indexed trace) and 1 (signature audit) runs.

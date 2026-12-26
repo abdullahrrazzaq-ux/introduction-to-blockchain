@@ -1,0 +1,8 @@
+# private keys, local ledgers and private reports must never be committed
+runtime/
+*.pem
+*.key
+*.sqlite
+__pycache__/
+*.pyc
+.env

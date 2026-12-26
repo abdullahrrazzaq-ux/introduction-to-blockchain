@@ -1,0 +1,5 @@
+seq,event,authority
+1,Issue C-101,Registrar
+2,Issue C-109,Employer
+3,Revoke C-101,Registrar
+5,Revoke C-102,Employer

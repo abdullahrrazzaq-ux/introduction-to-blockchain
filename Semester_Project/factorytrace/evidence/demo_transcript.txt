@@ -1,0 +1,74 @@
+== 1. Fresh setup ==
+10 synthetic batches, 7 signed QC certificates, 29 events loaded
+
+== 2. Create two new batches ==
+APPENDED evt-000030 BATCH_CREATED LOT-DEMO-1 by MFG-A-01 hash=38797a9719a2a1dd
+APPENDED evt-000031 BATCH_CREATED LOT-DEMO-2 by MFG-A-01 hash=0c8dfcc3d5084f8b
+
+== 3. Approve one with a signed QC event ==
+APPENDED evt-000032 QC_APPROVED   LOT-DEMO-1 by QC-A-01 hash=2d43f8768425e307
+
+== 4. Requests that must be refused ==
+REJECTED (logistics tries to approve): role logistics is not permitted to perform QC_APPROVED
+REJECTED (dispatch before approval): DISPATCHED not allowed for LOT-DEMO-2 in state CREATED
+REJECTED (replay of accepted approval): replay: this nonce was already accepted
+REJECTED (payload changed after signing): invalid signature
+REJECTED (signed with the wrong key): invalid signature
+events before and after refusals: 33 33
+
+== 5. Dispatch, receive, trace, verify ==
+APPENDED evt-000033 DISPATCHED    LOT-DEMO-1 by LOG-A-01 hash=adae44769131b003
+APPENDED evt-000034 RECEIVED      LOT-DEMO-1 by LOG-A-01 hash=8d4615cfc30d4e04
+  evt-000030 2026-12-26T11:24:41Z BATCH_CREATED MFG-A-01  demo batch
+  evt-000032 2026-12-26T11:24:41Z QC_APPROVED   QC-A-01   CERT-DEMO-1
+  evt-000033 2026-12-26T11:24:41Z DISPATCHED    LOG-A-01  
+  evt-000034 2026-12-26T11:24:41Z RECEIVED      LOG-A-01  
+CURRENT STATE: RECEIVED | certificate: CERT-DEMO-1 VALID
+{'cert_id': 'CERT-DEMO-1', 'batch_id': 'LOT-DEMO-1', 'batch_state': 'RECEIVED', 'signer': 'QC-A-01', 'valid': True, 'reason': 'signature, ledger and document OK'}
+{'cert_id': 'CERT-DEMO-1', 'batch_id': 'LOT-DEMO-1', 'batch_state': 'RECEIVED', 'signer': 'QC-A-01', 'valid': False, 'reason': 'WARNING: document was modified, hash does not match'}
+
+== 6. Revoke certificate, then recall ==
+APPENDED evt-000035 CERT_REVOKED  LOT-DEMO-1 by QC-A-01 hash=867612cce2bcf35f
+{'cert_id': 'CERT-DEMO-1', 'batch_id': 'LOT-DEMO-1', 'batch_state': 'RECEIVED', 'signer': 'QC-A-01', 'valid': False, 'reason': 'CERTIFICATE REVOKED'}
+APPENDED evt-000036 RECALLED      LOT-DEMO-1 by MFG-A-01 hash=2adbe38ec05243be
+  evt-000030 2026-12-26T11:24:41Z BATCH_CREATED MFG-A-01  demo batch
+  evt-000032 2026-12-26T11:24:41Z QC_APPROVED   QC-A-01   CERT-DEMO-1
+  evt-000033 2026-12-26T11:24:41Z DISPATCHED    LOG-A-01  
+  evt-000034 2026-12-26T11:24:41Z RECEIVED      LOG-A-01  
+  evt-000035 2026-12-26T11:24:42Z CERT_REVOKED  QC-A-01   CERT-DEMO-1 sensor calibration error
+  evt-000036 2026-12-26T11:24:42Z RECALLED      MFG-A-01  precautionary recall
+CURRENT STATE: RECALLED | certificate: CERT-DEMO-1 REVOKED
+
+== 7. Tampering with a copied history ==
+real ledger          : (True, '37 events verified')
+one event edited     : (False, 'event 1: content changed (digest mismatch)')
+last 2 events cut    : (True, '35 events verified') <- a hash chain alone does NOT notice this
+same, with head anchor: (False, 'head hash differs from the external anchor (history was cut or rewritten)')
+
+== 8. Merkle proof and three peers ==
+Merkle root a290f34d388e6eed50cbb520156821b27cfd9a1765afee8a6d7cf4af0902e833
+proof for event 5 uses 6 hashes instead of 37: True
+1) Normal sync of events 0..17, each sent to a different node
+  node 0: events= 18 head=f577adbb6a12 accepted=18 duplicate=12 rejected=0 conflict=0
+  node 1: events= 18 head=f577adbb6a12 accepted=18 duplicate=12 rejected=0 conflict=0
+  node 2: events= 18 head=f577adbb6a12 accepted=18 duplicate=12 rejected=0 conflict=0
+2) Same event sent again
+   ('DUPLICATE', 'seq 1')
+3) Changed event, old digest
+   ('REJECTED', 'seq 1: digest mismatch')
+4) Changed event, digest recomputed, signature cannot be recomputed
+   ('REJECTED', 'seq 900: signature invalid')
+5) Two different signed events compete for the same position
+   ('CONFLICT', 'seq 1: kept d4e043df, refused 9a58fef9')
+   First received wins on each node. Real consensus would need a protocol to decide this.
+6) Node 2 goes offline while the remaining events arrive
+  node 0: events= 37 head=2adbe38ec052 accepted=37 duplicate=13 rejected=0 conflict=0
+  node 1: events= 37 head=2adbe38ec052 accepted=37 duplicate=12 rejected=2 conflict=0
+  node 2: events= 18 head=f577adbb6a12 accepted=18 duplicate=12 rejected=0 conflict=1
+7) Node 2 returns and node 0 resends what it is missing
+  node 0: events= 37 head=2adbe38ec052 accepted=37 duplicate=13 rejected=0 conflict=0
+  node 1: events= 37 head=2adbe38ec052 accepted=37 duplicate=31 rejected=2 conflict=0
+  node 2: events= 37 head=2adbe38ec052 accepted=37 duplicate=12 rejected=0 conflict=1
+ALL THREE NODES HOLD THE SAME EVENT SET: True
+
+DEMO CHECKS PASSED: 16 / 16

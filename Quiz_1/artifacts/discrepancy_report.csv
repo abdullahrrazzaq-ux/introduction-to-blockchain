@@ -1,0 +1,6 @@
+seq,classification,registrar,employer
+1,MATCH,Issue C-101 / Registrar,Issue C-101 / Registrar
+2,EVENT_CHANGED + AUTHORITY_CHANGED,Issue C-102 / Registrar,Issue C-109 / Employer
+3,MATCH,Revoke C-101 / Registrar,Revoke C-101 / Registrar
+4,MISSING_IN_EMPLOYER,Issue C-103 / Registrar,(missing)
+5,MISSING_IN_REGISTRAR,(missing),Revoke C-102 / Employer

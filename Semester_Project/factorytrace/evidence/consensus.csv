@@ -1,0 +1,11 @@
+model,setting,expected,measured,unit,mean_seconds
+PoW,difficulty 1,16,9.1,mean attempts,2.4e-05
+PoW,difficulty 2,256,136.4,mean attempts,0.000285
+PoW,difficulty 3,4096,2586.6,mean attempts,0.005455
+PoW,difficulty 4,65536,67564.5,mean attempts,0.140787
+PoS,MFG stake 50,50.0,51.2,% of slots,9.7e-08
+PoS,QC stake 30,30.0,29.6,% of slots,9.7e-08
+PoS,LOG stake 20,20.0,19.2,% of slots,9.7e-08
+PoS (MFG slashed),MFG stake 30,37.5,38.0,% of slots,9.4e-08
+PoS (MFG slashed),QC stake 30,37.5,37.9,% of slots,9.4e-08
+PoS (MFG slashed),LOG stake 20,25.0,24.1,% of slots,9.4e-08

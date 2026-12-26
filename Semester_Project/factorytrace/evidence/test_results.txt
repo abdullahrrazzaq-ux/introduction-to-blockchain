@@ -1,0 +1,34 @@
+test_AT01_register (test_factorytrace.Acceptance.test_AT01_register) ... ok
+test_AT02_authorized_approval (test_factorytrace.Acceptance.test_AT02_authorized_approval) ... ok
+test_AT03_logistics_cannot_approve (test_factorytrace.Acceptance.test_AT03_logistics_cannot_approve) ... ok
+test_AT04_dispatch_without_approval (test_factorytrace.Acceptance.test_AT04_dispatch_without_approval) ... ok
+test_AT05_full_trace (test_factorytrace.Acceptance.test_AT05_full_trace) ... ok
+test_AT06_broken_link_detected (test_factorytrace.Acceptance.test_AT06_broken_link_detected) ... ok
+test_AT06_tamper_detected (test_factorytrace.Acceptance.test_AT06_tamper_detected) ... ok
+test_AT07_replay (test_factorytrace.Acceptance.test_AT07_replay) ... ok
+test_AT08_payload_changed_after_signing (test_factorytrace.Acceptance.test_AT08_payload_changed_after_signing) ... ok
+test_AT09_revocation (test_factorytrace.Acceptance.test_AT09_revocation) ... ok
+test_AT10_three_nodes_agree (test_factorytrace.Acceptance.test_AT10_three_nodes_agree) ... ok
+test_AT11_benchmark_writes_evidence (test_factorytrace.Acceptance.test_AT11_benchmark_writes_evidence) ... ok
+test_auditor_is_read_only (test_factorytrace.Security.test_auditor_is_read_only) ... ok
+test_database_blocks_update_and_delete (test_factorytrace.Security.test_database_blocks_update_and_delete) ... ok
+test_rehashed_forgery_fails_on_signature (test_factorytrace.Security.test_rehashed_forgery_fails_on_signature) ... ok
+test_reordering_detected (test_factorytrace.Security.test_reordering_detected) ... ok
+test_swapped_policy_detected (test_factorytrace.Security.test_swapped_policy_detected) ... ok
+test_truncation_needs_external_anchor (test_factorytrace.Security.test_truncation_needs_external_anchor) ... ok
+test_unknown_identity (test_factorytrace.Security.test_unknown_identity) ... ok
+test_wrong_private_key (test_factorytrace.Security.test_wrong_private_key) ... ok
+test_canonical_hash_ignores_key_order (test_factorytrace.Units.test_canonical_hash_ignores_key_order) ... ok
+test_certificate_id_is_unique (test_factorytrace.Units.test_certificate_id_is_unique) ... ok
+test_cli_errors_are_clean (test_factorytrace.Units.test_cli_errors_are_clean) ... ok
+test_merkle_root_and_proofs (test_factorytrace.Units.test_merkle_root_and_proofs) ... ok
+test_modified_document_warning (test_factorytrace.Units.test_modified_document_warning) ... ok
+test_pow_and_pos_models (test_factorytrace.Units.test_pow_and_pos_models) ... ok
+test_qc_rejection_blocks_dispatch (test_factorytrace.Units.test_qc_rejection_blocks_dispatch) ... ok
+test_recall_keeps_history_and_blocks_repeat (test_factorytrace.Units.test_recall_keeps_history_and_blocks_repeat) ... ok
+test_sample_data_and_no_private_text_in_ledger (test_factorytrace.Units.test_sample_data_and_no_private_text_in_ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.817s
+
+OK
