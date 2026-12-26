@@ -34,6 +34,10 @@ Each lab folder has the code, an executed notebook, a README with steps and resu
 | Quiz 1 (Labs 01 to 05) | [Quiz_1](Quiz_1) | [README with findings](Quiz_1/README.md) |
 | FactoryTrace, semester project | [Semester_Project/factorytrace](Semester_Project/factorytrace) | [technical report](Semester_Project/factorytrace/docs/06_technical_report.md) |
 
+## Quiz
+
+The complete quiz (answers, output and code) is in [QUIZ.md](QUIZ.md).
+
 ## Viva
 
 All questions and answers are in [VIVA.md](VIVA.md).
